@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.200
+
+New Hebrew letters, closer to the bold lines and curves of the English. The English is unchanged.
+
+- Horizontal strokes about as thick as the uprights
+- Full curves in shin, tes, samekh, kaf, ayin, lamed, kuf, pey, and tsadi
+- A straight alef, a curved zayin, and a gimel with a curved foot
+- Lamed, kuf, and tsadi drawn with a stroke of even width
+- Fewer nekudos and ta’amim that touch in the condensed Thin
+
+Many Hebrew letters have a new width, so check line and page breaks in documents set in 1.100.
+
 ## 1.100
 
 First public release.

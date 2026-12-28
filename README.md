@@ -8,7 +8,7 @@ GPF Goldstein Schweizer is a strong, plain sans serif for print and screen. It h
 
 ## Download
 
-**[Download the latest version (zip)](https://github.com/Goldstein-Press/gpf-goldstein-schweizer/releases/latest/download/GPF-Goldstein-Schweizer.zip)**
+**[Download the latest version (zip)](https://github.com/Goldstein-Press/gpf-schweizer/releases/latest/download/GPF-Goldstein-Schweizer.zip)**
 
 Unzip it, then install the files you need. Restart any design programs that were open.
 
@@ -64,7 +64,7 @@ In `GPFGoldsteinSchweizerVF.ttf`, weight runs from 100 to 900, and width from 75
 - **Pointed text** needs more leading than plain text, especially with ta’amim.
 - **Outlined letters:** the variable fonts are built from overlapping shapes, which show if you give the letters an outline. The separate weights have no overlaps.
 - **Short names:** some Windows apps limit font names to 31 characters. In those apps, some weights have a shorter name, such as “GPF Goldstein Schw cnd SemiBold”.
-- **Nekudos and ta’amim** were checked by computer in a sample of 16,000 of the word forms in Tanaḥ. In the normal width, marks touch each other or a letter in fewer than 1 in 1,000 words of running text. In the condensed width it is about 1 in 1,000 in Regular, and up to 1 in 200 in Thin.
+- **Nekudos and ta’amim** were checked by computer in a sample of 16,000 of the word forms in Tanaḥ. In the normal width, marks touch each other or a letter in fewer than 1 in 1,000 words of running text. In the condensed width it is up to 1 in 500, in Black.
 - **Tested in** Google Chrome and InDesign 22.1. It hasn’t been tested in Word yet.
 
 ## Using it on a website
@@ -89,6 +89,8 @@ h1 {
 
 Helvetica was the model for the proportions of the English and its closed shapes. Every outline was drawn new for this typeface, and none was copied or traced from another font. Some details are deliberately different: round dots, a straight leg on the R, no spur on the G, and no tail on the a.
 
+The Hebrew was redrawn in version 1.200 to match the English more closely: full curves in the round letters, and horizontal strokes as heavy as the uprights.
+
 Helvetica is a trademark of Monotype. GPF Goldstein Schweizer is not connected with Monotype.
 
 ## Licence
@@ -105,6 +107,6 @@ This is a summary only. The [full licence](OFL.txt) is what applies.
 
 ## Feedback
 
-Please report problems by [opening an issue](https://github.com/Goldstein-Press/gpf-goldstein-schweizer/issues), or write to [editor@goldsteinpress.com](mailto:editor@goldsteinpress.com).
+Please report problems by [opening an issue](https://github.com/Goldstein-Press/gpf-schweizer/issues), or write to [editor@goldsteinpress.com](mailto:editor@goldsteinpress.com).
 
 GPF Goldstein Schweizer is a Goldstein Press Foundry typeface, published by [Goldstein Press](https://goldsteinpress.com).
