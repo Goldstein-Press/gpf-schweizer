@@ -62,6 +62,7 @@ In `GPFGoldsteinSchweizerVF.ttf`, weight runs from 100 to 900, and width from 75
 
 - **InDesign:** set Hebrew paragraphs right to left, with the Adobe World-Ready Composer.
 - **Pointed text** needs more leading than plain text, especially with ta’amim.
+- **Footnote marks:** † and ‡ are drawn as two and three asterisks, not as crosses. They work with automatic footnote symbols. If you set the text in another font, the usual daggers come back.
 - **Outlined letters:** the variable fonts are built from overlapping shapes, which show if you give the letters an outline. The separate weights have no overlaps.
 - **Short names:** some Windows apps limit font names to 31 characters. In those apps, some weights have a shorter name, such as “GPF Goldstein Schw cnd SemiBold”.
 - **Nekudos and ta’amim** were checked by computer in a sample of 16,000 of the word forms in Tanaḥ. In the normal width, marks touch each other or a letter in fewer than 1 in 1,000 words of running text. In the condensed width it is up to 1 in 500, in Black.

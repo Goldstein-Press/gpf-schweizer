@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.210
+
+- 6 and 9: a wider curve in the arm, so the 9 no longer looks top heavy, and slightly more space on the straighter side
+- † and ‡ are now two and three asterisks, not crosses. They can also be typed as ⁑ (U+2051) and ⁂ (U+2042).
+- A lighter asterisk, to match the weight of the letters
+
+The letters are unchanged. The 6, the 9, and the tabular figures are slightly wider, so check line breaks in documents with many figures.
+
 ## 1.200
 
 New Hebrew letters, closer to the bold lines and curves of the English. The English is unchanged.
