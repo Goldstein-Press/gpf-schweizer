@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.220
+
+- A narrower shin, with the right branch closer to the middle one, so that the two gaps look equal
+
+Hebrew lines with a shin are slightly shorter, so check line and page breaks.
+
 ## 1.210
 
 - 6 and 9: a wider curve in the arm, so the 9 no longer looks top heavy, and slightly more space on the straighter side
